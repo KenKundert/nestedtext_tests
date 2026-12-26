@@ -69,7 +69,7 @@ string_in (str):
     string contains a *NestedText* document, though that document may contain 
     errors.  This string may contain Unicode characters and Unicode escape 
     sequences.  It is generally recommended that Unicode white space be given 
-    using escape sequences so that there presence is obvious.
+    using escape sequences so that their presence is obvious.
 
 bytes_in (str):
     This is an alternate to *string_in*.  In this case the *NestedText* document 
